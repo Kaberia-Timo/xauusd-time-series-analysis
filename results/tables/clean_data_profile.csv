@@ -1,0 +1,4 @@
+Frequency,Observations,First UTC,Last UTC,Duplicate timestamps,Missing OHLC values,Fields
+Daily,1556,2021-12-15 00:00:00+00:00,2026-12-15 00:00:00+00:00,0,0,"open, high, low, close, volume"
+Hourly source,29593,2021-12-15 00:00:00+00:00,2026-12-15 23:00:00+00:00,0,0,"open, high, low, close, volume"
+8-hour,2582,2021-12-15 00:00:00+00:00,2026-12-15 08:00:00+00:00,0,0,"open, high, low, close, volume, hour_count"

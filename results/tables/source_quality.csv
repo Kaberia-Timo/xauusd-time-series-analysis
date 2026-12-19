@@ -1,0 +1,3 @@
+Source,Raw rows,Raw timestamp missing,Invalid timestamp,Outside study window,Off-grid timestamp,Repeated timestamp rows,Missing/nonfinite OHLC rows,Impossible OHLC rows,Exact duplicates removed,Conflicting timestamps removed,Clean rows,Unobserved UTC grid slots,First UTC,Last UTC,Fields,Raw missing open,Raw missing high,Raw missing low,Raw missing close,Clean missing volume
+D1,1556,0,0,0,0,0,0,0,0,0,1556,271,2021-12-15 00:00:00+00:00,2026-12-15 00:00:00+00:00,"open, high, low, close, volume",0,0,0,0,0
+H1,29593,0,0,0,0,0,0,0,0,0,29593,14255,2021-12-15 00:00:00+00:00,2026-12-15 23:00:00+00:00,"open, high, low, close, volume",0,0,0,0,0

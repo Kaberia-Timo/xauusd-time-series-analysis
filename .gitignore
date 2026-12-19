@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+xauusd_source/
+xauusd_submission/
+XAUUSD_Submission_Outputs.zip

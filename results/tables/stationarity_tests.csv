@@ -1,0 +1,5 @@
+Series,N,ADF statistic,ADF p-value,ADF lags,ADF 5% critical,ADF reject,KPSS statistic,KPSS p-value bound,KPSS lags,KPSS 5% critical,KPSS reject,Interpretation at 5%
+Daily price,1556,-0.7256345387319711,0.8399974192450103,7,-2.863408896544693,False,5.359605363857488,<0.01,25,0.463,True,Evidence against level stationarity
+Daily returns,1555,-15.321502284521653,4.058310449718551e-28,6,-2.863408896544693,True,0.16086885101413467,>0.1,3,0.463,False,Consistent with level stationarity
+8-hour price,2582,-0.7427080986711049,0.8353749541204454,23,-2.8626705556366505,False,7.432073180383097,<0.01,30,0.463,True,Evidence against level stationarity
+8-hour returns,2581,-17.42641831311197,4.793946561627892e-30,7,-2.862663960978616,True,0.16248363262608276,>0.1,11,0.463,False,Consistent with level stationarity

@@ -1,0 +1,1 @@
+source_row_zero_based,raw_time,raw_open,raw_high,raw_low,raw_close,raw_volume,invalid_time,outside_study,off_grid,missing_or_nonfinite_ohlc,impossible_ohlc,repeated_timestamp,conflicting_timestamp
